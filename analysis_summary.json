@@ -1,0 +1,884 @@
+{
+  "log": {
+    "raw_rows": 39966,
+    "raw_cols": 25,
+    "nulls_payment": 25928,
+    "nulls_segment": 6761,
+    "nulls_client": 7047,
+    "nulls_modification": 3591,
+    "empty_rows_removed": 0,
+    "exact_duplicates_removed": 18712,
+    "units_removed_with_exact_duplicates": 18723,
+    "revenue_removed_with_exact_duplicates": 534300246.58,
+    "shifted_rows_fixed": 24,
+    "company_aliases_rewritten": 226,
+    "company_alias_duplicates_removed": 0,
+    "niva_volume_fixed": 25,
+    "power_instead_of_volume": 3,
+    "kwh_instead_of_volume": 1,
+    "zero_quantity_filled": 6,
+    "clean_rows": 21254,
+    "clean_cols": 17,
+    "nulls": {
+      "sale_date": 0,
+      "company": 0,
+      "brand": 0,
+      "model": 0,
+      "production_year": 233,
+      "country": 0,
+      "fuel": 1893,
+      "engine_volume_l": 2302,
+      "transmission": 2308,
+      "drive": 2294,
+      "region": 0,
+      "oblast": 0,
+      "quantity": 0,
+      "price_usd": 0,
+      "sales_usd": 0,
+      "segment_2013": 0,
+      "class_2013": 0
+    }
+  },
+  "units": 35151,
+  "revenue": 814858722.44,
+  "deals": 21254,
+  "avg_check": 23181.6654558903,
+  "median_price": 20700.0,
+  "mean_price": 27997.88337395314,
+  "price_min": 7100.0,
+  "price_max": 328510.97,
+  "engine_median": 2.0,
+  "engine_mean": 2.293066272688898,
+  "engine_max": 13.0,
+  "engine_missing_share": 0.10830902418368307,
+  "production_year_mode": 2019,
+  "production_year_mode_share": 0.7585843930471395,
+  "monthly": [
+    {
+      "month": 1,
+      "units": 2972,
+      "revenue": 68339701.94
+    },
+    {
+      "month": 2,
+      "units": 3219,
+      "revenue": 70724720.3
+    },
+    {
+      "month": 3,
+      "units": 3569,
+      "revenue": 82406247.2
+    },
+    {
+      "month": 4,
+      "units": 4315,
+      "revenue": 99851721.19
+    },
+    {
+      "month": 5,
+      "units": 4275,
+      "revenue": 105680311.08
+    },
+    {
+      "month": 6,
+      "units": 4246,
+      "revenue": 100639370.51
+    },
+    {
+      "month": 7,
+      "units": 4467,
+      "revenue": 103793982.35
+    },
+    {
+      "month": 8,
+      "units": 4286,
+      "revenue": 96217410.47
+    },
+    {
+      "month": 9,
+      "units": 3802,
+      "revenue": 87205257.4
+    }
+  ],
+  "peak_units_month": 7,
+  "peak_units": 4467,
+  "peak_revenue_month": 5,
+  "peak_revenue": 105680311.08,
+  "trough_units_month": 1,
+  "trough_units": 2972,
+  "brands": [
+    {
+      "name": "Lada",
+      "units": 11085,
+      "revenue": 107766678.93,
+      "deals": 1962,
+      "unit_share": 0.3153537594947512,
+      "revenue_share": 0.13225197934594746
+    },
+    {
+      "name": "Hyundai",
+      "units": 5010,
+      "revenue": 113784215.28,
+      "deals": 5010,
+      "unit_share": 0.14252795084065886,
+      "revenue_share": 0.13963673965382167
+    },
+    {
+      "name": "Toyota",
+      "units": 3779,
+      "revenue": 156417724.57,
+      "deals": 3779,
+      "unit_share": 0.10750761002531933,
+      "revenue_share": 0.19195686351816332
+    },
+    {
+      "name": "Kia",
+      "units": 2346,
+      "revenue": 45415000.0,
+      "deals": 823,
+      "unit_share": 0.06674063326790133,
+      "revenue_share": 0.05573358761382593
+    },
+    {
+      "name": "Nissan",
+      "units": 1651,
+      "revenue": 39722742.13,
+      "deals": 1042,
+      "unit_share": 0.04696879178401753,
+      "revenue_share": 0.048748011202549145
+    },
+    {
+      "name": "GAZ",
+      "units": 1361,
+      "revenue": 23823190.33,
+      "deals": 1361,
+      "unit_share": 0.038718670877073195,
+      "revenue_share": 0.02923597634037005
+    },
+    {
+      "name": "UAZ",
+      "units": 1215,
+      "revenue": 16868501.55,
+      "deals": 781,
+      "unit_share": 0.03456516173081847,
+      "revenue_share": 0.020701136387776802
+    },
+    {
+      "name": "Renault",
+      "units": 1193,
+      "revenue": 16066017.91,
+      "deals": 1193,
+      "unit_share": 0.033939290489602,
+      "revenue_share": 0.019716323170588607
+    },
+    {
+      "name": "Volkswagen",
+      "units": 1048,
+      "revenue": 21654010.37,
+      "deals": 486,
+      "unit_share": 0.02981423003612984,
+      "revenue_share": 0.026573944382849064
+    },
+    {
+      "name": "Skoda",
+      "units": 776,
+      "revenue": 19693149.5,
+      "deals": 370,
+      "unit_share": 0.022076185599271714,
+      "revenue_share": 0.0241675629869079
+    }
+  ],
+  "models": [
+    {
+      "name": "Granta",
+      "units": 3663,
+      "revenue": 26664805.26,
+      "deals": 462,
+      "unit_share": 0.10420756166254161,
+      "revenue_share": 0.03272322492929245
+    },
+    {
+      "name": "Vesta",
+      "units": 2650,
+      "revenue": 31081473.67,
+      "deals": 624,
+      "unit_share": 0.0753890358738016,
+      "revenue_share": 0.03814338953988261
+    },
+    {
+      "name": "4x4",
+      "units": 2469,
+      "revenue": 22338600.0,
+      "deals": 251,
+      "unit_share": 0.07023982248015703,
+      "revenue_share": 0.027414077293189735
+    },
+    {
+      "name": "Largus",
+      "units": 1682,
+      "revenue": 19161900.0,
+      "deals": 265,
+      "unit_share": 0.04785070126027709,
+      "revenue_share": 0.023515610095725444
+    },
+    {
+      "name": "Tucson",
+      "units": 1375,
+      "revenue": 36445429.48,
+      "deals": 1375,
+      "unit_share": 0.03911695257602913,
+      "revenue_share": 0.044726071497238666
+    },
+    {
+      "name": "Accent",
+      "units": 1254,
+      "revenue": 20963489.35,
+      "deals": 1254,
+      "unit_share": 0.03567466074933857,
+      "revenue_share": 0.025726532431569565
+    },
+    {
+      "name": "Camry",
+      "units": 1173,
+      "revenue": 39208845.46,
+      "deals": 1173,
+      "unit_share": 0.03337031663395067,
+      "revenue_share": 0.04811735381882354
+    },
+    {
+      "name": "Creta",
+      "units": 1054,
+      "revenue": 21112880.29,
+      "deals": 1054,
+      "unit_share": 0.02998492219282524,
+      "revenue_share": 0.025909865978706013
+    }
+  ],
+  "companies": [
+    {
+      "name": "БИПЭК АВТО",
+      "units": 15098,
+      "revenue": 185168228.43,
+      "deals": 3599,
+      "unit_share": 0.42951836363119117,
+      "revenue_share": 0.22723967152923788
+    },
+    {
+      "name": "Astana Motors",
+      "units": 5011,
+      "revenue": 113815223.24,
+      "deals": 5011,
+      "unit_share": 0.14255639953344143,
+      "revenue_share": 0.13967479282690073
+    },
+    {
+      "name": "Toyota Motor Kazakhstan",
+      "units": 4450,
+      "revenue": 199849884.5,
+      "deals": 4450,
+      "unit_share": 0.12659668288242154,
+      "revenue_share": 0.24525709671680596
+    },
+    {
+      "name": "Вираж",
+      "units": 2015,
+      "revenue": 32491835.22,
+      "deals": 2015,
+      "unit_share": 0.057324115956871785,
+      "revenue_share": 0.03987419453854156
+    },
+    {
+      "name": "Nissan Manufacturing RUS",
+      "units": 1724,
+      "revenue": 44233125.28,
+      "deals": 1115,
+      "unit_share": 0.04904554635714489,
+      "revenue_share": 0.05428318316032629
+    },
+    {
+      "name": "Renault Россия",
+      "units": 1193,
+      "revenue": 16066017.91,
+      "deals": 1193,
+      "unit_share": 0.033939290489602,
+      "revenue_share": 0.019716323170588607
+    },
+    {
+      "name": "Allur Auto",
+      "units": 756,
+      "revenue": 17452628.43,
+      "deals": 646,
+      "unit_share": 0.021507211743620382,
+      "revenue_share": 0.021417980748540223
+    },
+    {
+      "name": "Volkswagen Group Rus",
+      "units": 655,
+      "revenue": 13355742.95,
+      "deals": 100,
+      "unit_share": 0.01863389377258115,
+      "revenue_share": 0.016390255859332004
+    }
+  ],
+  "regions": [
+    {
+      "name": "Алматы",
+      "units": 7674,
+      "revenue": 239998624.3,
+      "deals": 4906,
+      "unit_share": 0.2183152684134164,
+      "revenue_share": 0.29452789507038957
+    },
+    {
+      "name": "Нур-Султан",
+      "units": 5679,
+      "revenue": 154101771.98,
+      "deals": 3774,
+      "unit_share": 0.16156012631219596,
+      "revenue_share": 0.1891147112208115
+    },
+    {
+      "name": "Атырау",
+      "units": 2503,
+      "revenue": 47873558.87,
+      "deals": 1272,
+      "unit_share": 0.0712070780347643,
+      "revenue_share": 0.05875074727880212
+    },
+    {
+      "name": "Караганда",
+      "units": 2355,
+      "revenue": 45234245.72,
+      "deals": 1448,
+      "unit_share": 0.06699667150294444,
+      "revenue_share": 0.055511764768929876
+    },
+    {
+      "name": "Шымкент",
+      "units": 2318,
+      "revenue": 46509184.81,
+      "deals": 1449,
+      "unit_share": 0.06594406986998948,
+      "revenue_share": 0.05707637843126186
+    },
+    {
+      "name": "Костанай",
+      "units": 2211,
+      "revenue": 45514805.04,
+      "deals": 1400,
+      "unit_share": 0.06290005974225485,
+      "revenue_share": 0.05585606901735211
+    },
+    {
+      "name": "Усть-Каменогорск",
+      "units": 1864,
+      "revenue": 35069023.15,
+      "deals": 927,
+      "unit_share": 0.053028363346704216,
+      "revenue_share": 0.04303693656857458
+    },
+    {
+      "name": "Уральск",
+      "units": 1742,
+      "revenue": 33668873.59,
+      "deals": 1055,
+      "unit_share": 0.04955762282723109,
+      "revenue_share": 0.04131866379141462
+    }
+  ],
+  "segments": [
+    {
+      "name": "Легковые автомобили",
+      "units": 15097,
+      "revenue": 239691281.41,
+      "deals": 7599,
+      "unit_share": 0.4294899149384086,
+      "revenue_share": 0.2941507218481656
+    },
+    {
+      "name": "Внедорожники",
+      "units": 14352,
+      "revenue": 430422451.1,
+      "deals": 10294,
+      "unit_share": 0.40829563881539643,
+      "revenue_share": 0.5282172715917551
+    },
+    {
+      "name": "Коммерческие автомобили",
+      "units": 3511,
+      "revenue": 110802005.33,
+      "deals": 2594,
+      "unit_share": 0.09988336035959147,
+      "revenue_share": 0.13597695192881565
+    },
+    {
+      "name": "Минивэны",
+      "units": 1798,
+      "revenue": 22213833.58,
+      "deals": 376,
+      "unit_share": 0.05115074962305482,
+      "revenue_share": 0.027260963119451247
+    },
+    {
+      "name": "Пикапы",
+      "units": 393,
+      "revenue": 11729151.02,
+      "deals": 391,
+      "unit_share": 0.01118033626354869,
+      "revenue_share": 0.014394091511812522
+    }
+  ],
+  "classes": [
+    {
+      "name": "B класс",
+      "units": 11056,
+      "revenue": 125781966.45,
+      "deals": 4238,
+      "unit_share": 0.3145287474040568,
+      "revenue_share": 0.15436045904173487
+    },
+    {
+      "name": "Субкомпактные SUV",
+      "units": 5056,
+      "revenue": 64425986.71,
+      "deals": 2714,
+      "unit_share": 0.14383659070865693,
+      "revenue_share": 0.07906399592445161
+    },
+    {
+      "name": "Компактные SUV",
+      "units": 4416,
+      "revenue": 121665403.58,
+      "deals": 3664,
+      "unit_share": 0.1256294273278143,
+      "revenue_share": 0.1493085859297021
+    },
+    {
+      "name": "Среднеразмерные SUV",
+      "units": 2835,
+      "revenue": 115947069.82,
+      "deals": 2429,
+      "unit_share": 0.08065204403857643,
+      "revenue_share": 0.1422910090141883
+    },
+    {
+      "name": "Полноразмерные SUV",
+      "units": 2045,
+      "revenue": 128383990.99,
+      "deals": 1487,
+      "unit_share": 0.058177576740348784,
+      "revenue_share": 0.15755368072341305
+    },
+    {
+      "name": "C класс",
+      "units": 1947,
+      "revenue": 40824270.35,
+      "deals": 1499,
+      "unit_share": 0.05538960484765725,
+      "revenue_share": 0.050099813901183336
+    }
+  ],
+  "fuel": [
+    {
+      "name": "F",
+      "units": 31086,
+      "revenue": 689805397.37,
+      "deals": 18694,
+      "unit_share": 0.9710126819516461,
+      "revenue_share": 0.9291001580524616
+    },
+    {
+      "name": "D",
+      "units": 914,
+      "revenue": 51373240.56,
+      "deals": 653,
+      "unit_share": 0.028550009370900232,
+      "revenue_share": 0.0691947121694687
+    },
+    {
+      "name": "HYB",
+      "units": 10,
+      "revenue": 614939.0,
+      "deals": 10,
+      "unit_share": 0.00031236334103829577,
+      "revenue_share": 0.0008282624697790898
+    },
+    {
+      "name": "E",
+      "units": 4,
+      "revenue": 651025.4,
+      "deals": 4,
+      "unit_share": 0.0001249453364153183,
+      "revenue_share": 0.0008768673082906105
+    }
+  ],
+  "transmission": [
+    {
+      "name": "Автомат",
+      "units": 17520,
+      "revenue": 511995752.87,
+      "deals": 13684,
+      "unit_share": 0.5578907145586549,
+      "revenue_share": 0.7246998535404027
+    },
+    {
+      "name": "Механика",
+      "units": 13884,
+      "revenue": 194497770.44,
+      "deals": 5262,
+      "unit_share": 0.44210928544134503,
+      "revenue_share": 0.27530014645959744
+    }
+  ],
+  "drive": [
+    {
+      "name": "FWD",
+      "units": 13147,
+      "revenue": 187596961.16,
+      "deals": 4568,
+      "unit_share": 0.4158995286450919,
+      "revenue_share": 0.26140155267261106
+    },
+    {
+      "name": "4WD",
+      "units": 12622,
+      "revenue": 405738176.21,
+      "deals": 8775,
+      "unit_share": 0.39929138590996804,
+      "revenue_share": 0.5653641113588679
+    },
+    {
+      "name": "2WD",
+      "units": 4530,
+      "revenue": 99248259.76,
+      "deals": 4325,
+      "unit_share": 0.14330454588592578,
+      "revenue_share": 0.138294613307683
+    },
+    {
+      "name": "RWD",
+      "units": 1312,
+      "revenue": 25074777.59,
+      "deals": 1292,
+      "unit_share": 0.041504539559014265,
+      "revenue_share": 0.03493972266083797
+    }
+  ],
+  "fuel_coverage": 0.9107564507410885,
+  "transmission_coverage": 0.8934027481437228,
+  "segment_mix": {
+    "Внедорожники": 0.40829563881539643,
+    "Коммерческие автомобили": 0.09988336035959147,
+    "Легковые автомобили": 0.4294899149384086,
+    "Минивэны": 0.05115074962305482,
+    "Пикапы": 0.01118033626354869
+  },
+  "bulk_units": 8628,
+  "bulk_unit_share": 0.24545532132798498,
+  "bulk_deals": 460,
+  "largest_deal": {
+    "company": "БИПЭК АВТО",
+    "brand": "Lada",
+    "model": "4x4",
+    "quantity": 115,
+    "sales_usd": 1035000.0
+  },
+  "returns": [
+    {
+      "company": "БИПЭК АВТО",
+      "brand": "Skoda",
+      "model": "Superb",
+      "quantity": -1,
+      "sales_usd": -35588.25
+    }
+  ],
+  "export_unit_share": 0.012517424824329323,
+  "mercur": {
+    "deals": 387,
+    "units": 394,
+    "revenue": 15121529.1,
+    "unit_share": 0.011208784956331257,
+    "revenue_share": 0.018557240271933687,
+    "domestic_unit_share": 0.011350868600731756,
+    "domestic_revenue_share": 0.01886943233275508,
+    "avg_check": 38379.5154822335,
+    "median_price": 16270.01,
+    "regions": [
+      {
+        "name": "Алматы",
+        "units": 251,
+        "revenue": 11600584.29,
+        "deals": 245,
+        "unit_share": 0.6370558375634517,
+        "revenue_share": 0.7671568274137037
+      },
+      {
+        "name": "Нур-Султан",
+        "units": 51,
+        "revenue": 1502141.17,
+        "deals": 51,
+        "unit_share": 0.12944162436548223,
+        "revenue_share": 0.09933791484090058
+      },
+      {
+        "name": "Атырау",
+        "units": 43,
+        "revenue": 790024.54,
+        "deals": 43,
+        "unit_share": 0.10913705583756345,
+        "revenue_share": 0.05224501667625664
+      },
+      {
+        "name": "Караганда",
+        "units": 21,
+        "revenue": 399332.51,
+        "deals": 21,
+        "unit_share": 0.0532994923857868,
+        "revenue_share": 0.0264082096036174
+      },
+      {
+        "name": "Костанай",
+        "units": 14,
+        "revenue": 538794.64,
+        "deals": 13,
+        "unit_share": 0.03553299492385787,
+        "revenue_share": 0.035630962744369554
+      },
+      {
+        "name": "Уральск",
+        "units": 14,
+        "revenue": 290651.95,
+        "deals": 14,
+        "unit_share": 0.03553299492385787,
+        "revenue_share": 0.019221068721152017
+      }
+    ],
+    "region_count": 6,
+    "market_region_count": 26,
+    "brands": [
+      {
+        "name": "Volkswagen",
+        "units": 294,
+        "revenue": 6299195.98,
+        "deals": 287,
+        "unit_share": 0.7461928934010152,
+        "revenue_share": 0.41657136248211835
+      },
+      {
+        "name": "Porsche",
+        "units": 52,
+        "revenue": 5113512.69,
+        "deals": 52,
+        "unit_share": 0.1319796954314721,
+        "revenue_share": 0.3381610851775566
+      },
+      {
+        "name": "Audi",
+        "units": 48,
+        "revenue": 3708820.43,
+        "deals": 48,
+        "unit_share": 0.1218274111675127,
+        "revenue_share": 0.24526755234032518
+      }
+    ],
+    "models": [
+      {
+        "name": "Polo",
+        "units": 202,
+        "revenue": 2993377.37,
+        "deals": 202,
+        "unit_share": 0.5126903553299492,
+        "revenue_share": 0.19795467443831458
+      },
+      {
+        "name": "Tiguan",
+        "units": 67,
+        "revenue": 2184873.73,
+        "deals": 67,
+        "unit_share": 0.1700507614213198,
+        "revenue_share": 0.14448761864962453
+      },
+      {
+        "name": "Cayenne",
+        "units": 28,
+        "revenue": 2856255.45,
+        "deals": 28,
+        "unit_share": 0.07106598984771574,
+        "revenue_share": 0.18888668144017262
+      },
+      {
+        "name": "Q8",
+        "units": 17,
+        "revenue": 1521388.33,
+        "deals": 17,
+        "unit_share": 0.04314720812182741,
+        "revenue_share": 0.1006107464356895
+      },
+      {
+        "name": "Macan",
+        "units": 15,
+        "revenue": 1015619.57,
+        "deals": 15,
+        "unit_share": 0.03807106598984772,
+        "revenue_share": 0.06716381414099187
+      },
+      {
+        "name": "Panamera",
+        "units": 8,
+        "revenue": 1079061.59,
+        "deals": 8,
+        "unit_share": 0.02030456852791878,
+        "revenue_share": 0.07135929064210841
+      }
+    ],
+    "segments": [
+      {
+        "name": "Легковые автомобили",
+        "units": 234,
+        "revenue": 5809570.95,
+        "deals": 234,
+        "unit_share": 0.5939086294416244,
+        "revenue_share": 0.3841920292306947
+      },
+      {
+        "name": "Внедорожники",
+        "units": 145,
+        "revenue": 8703315.11,
+        "deals": 145,
+        "unit_share": 0.3680203045685279,
+        "revenue_share": 0.5755578719879592
+      },
+      {
+        "name": "Коммерческие автомобили",
+        "units": 8,
+        "revenue": 251411.11,
+        "deals": 2,
+        "unit_share": 0.02030456852791878,
+        "revenue_share": 0.016626037508336376
+      },
+      {
+        "name": "Минивэны",
+        "units": 5,
+        "revenue": 284190.39,
+        "deals": 5,
+        "unit_share": 0.012690355329949238,
+        "revenue_share": 0.01879376008342966
+      },
+      {
+        "name": "Пикапы",
+        "units": 2,
+        "revenue": 73041.54,
+        "deals": 1,
+        "unit_share": 0.005076142131979695,
+        "revenue_share": 0.004830301189580093
+      }
+    ],
+    "classes": [
+      {
+        "name": "B класс",
+        "units": 202,
+        "revenue": 2993377.37,
+        "deals": 202,
+        "unit_share": 0.5126903553299492,
+        "revenue_share": 0.19795467443831458
+      },
+      {
+        "name": "Компактные SUV",
+        "units": 67,
+        "revenue": 2184873.73,
+        "deals": 67,
+        "unit_share": 0.1700507614213198,
+        "revenue_share": 0.14448761864962453
+      },
+      {
+        "name": "Полноразмерные SUV",
+        "units": 67,
+        "revenue": 5842651.68,
+        "deals": 67,
+        "unit_share": 0.1700507614213198,
+        "revenue_share": 0.38637968695903907
+      },
+      {
+        "name": "F класс",
+        "units": 13,
+        "revenue": 1636860.8,
+        "deals": 13,
+        "unit_share": 0.03299492385786802,
+        "revenue_share": 0.10824704229151007
+      },
+      {
+        "name": "Среднеразмерные SUV",
+        "units": 11,
+        "revenue": 675789.7,
+        "deals": 11,
+        "unit_share": 0.027918781725888325,
+        "revenue_share": 0.044690566379295596
+      },
+      {
+        "name": "E класс",
+        "units": 9,
+        "revenue": 699852.51,
+        "deals": 9,
+        "unit_share": 0.02284263959390863,
+        "revenue_share": 0.04628186113797182
+      }
+    ],
+    "segment_mix": {
+      "Внедорожники": 0.3680203045685279,
+      "Коммерческие автомобили": 0.02030456852791878,
+      "Легковые автомобили": 0.5939086294416244,
+      "Минивэны": 0.012690355329949238,
+      "Пикапы": 0.005076142131979695
+    },
+    "brand_position": [
+      {
+        "brand": "Volkswagen",
+        "market_units": 1048,
+        "centre_units": 294,
+        "unit_share": 0.28053435114503816,
+        "market_revenue": 21654010.37,
+        "centre_revenue": 6299195.98,
+        "revenue_share": 0.29090204873675785,
+        "centre_avg_check": 21425.836666666666
+      },
+      {
+        "brand": "Audi",
+        "market_units": 48,
+        "centre_units": 48,
+        "unit_share": 1.0,
+        "market_revenue": 3708820.43,
+        "centre_revenue": 3708820.43,
+        "revenue_share": 1.0,
+        "centre_avg_check": 77267.09229166666
+      },
+      {
+        "brand": "Porsche",
+        "market_units": 52,
+        "centre_units": 52,
+        "unit_share": 1.0,
+        "market_revenue": 5113512.69,
+        "centre_revenue": 5113512.69,
+        "revenue_share": 1.0,
+        "centre_avg_check": 98336.78249999999
+      }
+    ],
+    "premium_gaps": [
+      {
+        "region": "Шымкент",
+        "premium_units": 70
+      },
+      {
+        "region": "Актобе",
+        "premium_units": 64
+      },
+      {
+        "region": "Усть-Каменогорск",
+        "premium_units": 56
+      },
+      {
+        "region": "Экспорт",
+        "premium_units": 32
+      }
+    ]
+  }
+}
